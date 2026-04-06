@@ -1,0 +1,6 @@
+{
+  "dart.openDevTools": "flutter",
+  "dart.devToolsLocation": {
+    "default": "beside"
+  }
+}
